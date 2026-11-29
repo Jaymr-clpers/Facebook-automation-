@@ -76,7 +76,12 @@ The code kit ships inside this skill folder at `kit/` (engine, tools, worked exa
 
 Then run `bash <skill>/kit/tools/setup.sh ~/shorts/<slug>`. It copies the engine and tools into the project, installs the vendored three.js, strips the types from toon.ts with Node 22 `module.stripTypeScriptTypes`, and links Playwright. No network is needed. If the vendored files are missing, it falls back to npm or a git clone.
 
-> Note: this copy of the skill was installed from a PDF that contained only the instructions, not the `kit/` folder. If `kit/` is absent, rebuild the engine following the Architecture and Engine gotchas sections below, fetching three.js r160 from npm and toon.ts from the repo above.
+> Note: this copy of the skill was installed from a PDF that held only the instructions, so the `kit/` here is a rebuild made for "What If You Were Born As Andrés Bonifacio?" (65.7 s, 15 shots). It follows the same architecture with these differences:
+> - Characters are drawn by `web/toon.js` (`drawPerson(g, spec, state)`, our own bean-head Pen) with outfits in `web/cast.js` (instead of `roman.js`/`toon.ts`). Poses are in `POSES`; a state may pass explicit `arms: [[shoulderDeg, elbowDeg], [..]]` for blends.
+> - The world is built zone by zone in `web/main.js` (each set sits at its own x offset), set-piece state comes from `worldAt(f)` in `web/story.js`, and `kit/example/story.bonifacio.js` is the worked example.
+> - `tools/timing.py` uses faster-whisper word timestamps (decode audio with ffmpeg to numpy; pass the user's script only to check the words). If the voiceover arrives in several files, check their order from the transcript and join them with ffmpeg concat before timing.
+> - Render in parallel: `node render.mjs frames "0-N" <i> <n>` for i in 0..n-1 (3 workers on 4 cores ran at about 21 frames/min).
+> - `castsheet.html` plus `shot.mjs` renders a character test sheet: `node shot.mjs web castsheet.html sheet.png`.
 
 - Requirements: Node 22.6+, Python 3 with numpy + Pillow, ffmpeg, and Playwright with Chromium (`npm i -g playwright && npx playwright install chromium` if missing).
 - If package registries are blocked, git over GitHub usually works. Never disable TLS or route around the proxy.

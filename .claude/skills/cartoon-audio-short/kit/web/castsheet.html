@@ -1,0 +1,10 @@
+<!doctype html><html><body style="margin:0;background:#d8e8d0"><canvas id=c width=2400 height=2000></canvas>
+<script type=module>
+import {drawPerson} from './toon.js'; import {CAST} from './cast.js';
+const g=document.getElementById('c').getContext('2d');
+const tests=[['andresKid',{expr:'smile'}],['andresTeen',{pose:'sell',prop:'fan',expr:'smile'}],['andres',{pose:'read',prop:'book',expr:'determined'}],['andresClerk',{pose:'stamp',prop:'stamp',expr:'neutral'}],['andresKKK',{pose:'fist',expr:'shout'}],['andresKKK',{pose:'flagUp',prop:'flagKKK',expr:'proud'}],['statue',{pose:'fist',prop:'bolo',propL:null,expr:'determined'}],['sib1',{expr:'sad'}],
+['sib2',{pose:'holdR',prop:'bowl',expr:'smile'}],['customer',{pose:'reachR',prop:'coin',expr:'smile'}],['vendor',{pose:'hip'}],['rizal',{expr:'worried'}],['guard',{pose:'rifle',prop:'rifle',expr:'angry'}],['kkk2',{pose:'tear',prop:'halfR',propL:'halfL',expr:'angry'}],['official1',{pose:'point',expr:'laugh'}],['judge1',{expr:'angry'}],
+['soldier1',{pose:'grabbedL',expr:'determined'}],['andres',{pose:'cheek',expr:'shock'}],['modern1',{pose:'wave',prop:'phflag',expr:'laugh'}],['modern4',{pose:'up',expr:'laugh'}],['andresTeen',{pose:'canes',prop:'canes',expr:'neutral',blink:1}],['andres',{pose:'hang',expr:'sad',tilt:-8}],['modern3',{pose:'hip',expr:'smile'}],['kkk3',{pose:'up',prop:'bolo',expr:'shout'}]];
+tests.forEach(([k,st],i)=>{g.save();g.translate((i%8)*300,Math.floor(i/8)*660);g.scale(0.5,0.5);g.fillStyle='rgba(0,0,0,0.05)';g.fillRect(0,0,600,1000);drawPerson(g,CAST[k],st);g.restore();g.fillStyle='#000';g.font='20px sans-serif';g.fillText(k,(i%8)*300+8,Math.floor(i/8)*660+520);});
+window.done=1;
+</script></body></html>

@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const root=process.argv[2], page_=process.argv[3], out=process.argv[4];
+const types={'.js':'text/javascript','.html':'text/html','.json':'application/json'};
+const srv=http.createServer((q,r)=>{const p=path.join(root,decodeURIComponent(q.url.split('?')[0]));fs.readFile(p,(e,d)=>{if(e){r.writeHead(404);r.end();return;}r.writeHead(200,{'Content-Type':types[path.extname(p)]||'application/octet-stream'});r.end(d);});}).listen(0);
+const port=srv.address().port;
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:2400,height:2000}});
+p.on('console',m=>console.log('console:',m.text()));p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto(`http://localhost:${port}/${page_}`);await p.waitForFunction('window.done',null,{timeout:20000});
+await p.locator('canvas').screenshot({path:out});await b.close();srv.close();
