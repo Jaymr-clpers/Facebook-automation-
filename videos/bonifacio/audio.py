@@ -188,7 +188,7 @@ for k in range(3): add(sfx, F(402 + k * 4), ting(1400 + k * 200, 0.3), 0.35)
 add(sfx, F(482), thunk(140, 0.15), 0.5)
 for k in range(8): add(sfx, F(506 + k * 5), thunk(200 + k * 10, 0.08), 0.3)
 add(sfx, F(556), whoosh(0.3, 2000, 7000), 0.4); add(sfx, F(612), whoosh(0.3, 2000, 7000), 0.4)
-for fr in (686, 699): add(sfx, F(fr), thunk(110, 0.25), 0.9)
+for fr in (679, 689, 699, 709): add(sfx, F(fr), thunk(110, 0.25), 0.9)
 add(sfx, F(744), ting(1600, 1.2), 0.5); add(sfx, F(748), ting(2100, 1.0), 0.35)
 # pier
 ambience(F(786), F(946), 'water')
@@ -209,7 +209,7 @@ for k in range(27): add(sfx, F(1324 + k * 2), bp(noise(int(0.04 * SR)), 2500, 70
 add(sfx, F(1356) - 0.2, whoosh(0.4), 0.5); add(sfx, F(1402) - 0.2, whoosh(0.5), 0.5)
 add(sfx, F(1497), thunk(65, 0.6), 0.8)
 # storm out
-for k in range(6): add(sfx, F(1542 + k * 4.3), thunk(95, 0.14), 0.7)
+for k in range(7): add(sfx, F(1540 + k * 4.3), thunk(95, 0.14), 0.7)
 add(sfx, F(1553), creak(0.5), 0.7); add(sfx, F(1570), thunk(70, 0.5), 1.1); add(sfx, F(1570), rumble(0.6), 0.6)
 # arrest
 for k in range(8): add(sfx, F(1598 + k * 3.2), step(), 0.55)

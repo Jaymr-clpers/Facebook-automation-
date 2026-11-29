@@ -140,6 +140,8 @@ function mountain(x, z, r, h, parent) {
   add(tbox(0.3, 2.4, 1.6, mat.plaster, 2.5), g, -7, 3.8, -0.5);
   const door = new THREE.Group(); add(tbox(0.08, 2.6, 1.4, mat.plV, 1), door, 0, 1.3, 0.7); W_.door = add(door, g, -6.9, 0, -1.2);
   add(tbox(14, 0.3, 12, mat.plDark), g, 0, 5.1, 0, { cast: false });
+  add(tbox(24, 0.2, 30, mat.dirt, 2), g, -19.15, -0.1, 0);
+  for (const z of [-5, 3, 9]) tree(-14, z, 1, g);
   // right wall
   add(tbox(0.3, 5, 12, mat.plaster, 2.5), g, 7, 2.5, 0);
   // back windows
@@ -276,6 +278,16 @@ function nipaHut(x, z, ry = 0, parent, w = 4, d = 3.2) {
   W_.oathTex = new THREE.CanvasTexture(pc); W_.oathTex.colorSpace = THREE.SRGBColorSpace;
   const op = plane(0.42, 0.56, M(W_.oathTex)); op.rotation.x = -Math.PI / 2; op.rotation.z = 0.12;
   W_.oath = add(op, g, X + 0.15, 0.846, -2.05, { cast: false });
+  const ht = PT.panel(128, 400, (q, w, h) => {
+    q.lineJoin = 'round'; q.strokeStyle = '#3b1d3a'; q.lineWidth = 7;
+    q.fillStyle = '#f3ecda'; q.beginPath(); q.rect(26, 250, 76, 150); q.fill(); q.stroke();
+    q.fillStyle = '#c98b5e'; q.beginPath(); q.ellipse(64, 205, 46, 58, 0, 0, 7); q.fill(); q.stroke();
+    q.beginPath(); q.moveTo(46, 175); q.lineTo(44, 40); q.quadraticCurveTo(64, 10, 84, 40); q.lineTo(82, 175); q.closePath(); q.fill(); q.stroke();
+    q.strokeStyle = 'rgba(59,29,58,0.6)'; q.lineWidth = 4; for (const y of [215, 238]) { q.beginPath(); q.moveTo(30, y); q.lineTo(98, y); q.stroke(); }
+  });
+  const hg = new THREE.PlaneGeometry(0.075, 0.235); hg.translate(0, -0.235 / 2 + 0.012, 0);
+  W_.hand = new THREE.Mesh(hg, Basic({ map: ht, transparent: true, alphaTest: 0.5, side: THREE.DoubleSide }));
+  W_.hand.userData.noND = true; W_.hand.visible = false; op.add(W_.hand);
   // floor book stacks
   W_.floorBooks = [];
   for (let s = 0; s < 3; s++) for (let i = 0; i < 6; i++) { const b = add(tbox(0.45, 0.09, 0.32, C(bcols[(i + s) % 5])), g, X - 2.7 + s * 0.6, 0.05 + i * 0.095, -2.5 + s * 0.15); b.rotation.y = ((i * 7 + s) % 5 - 2) * 0.1; W_.floorBooks.push(b); }
@@ -591,7 +603,8 @@ function worldState(f, ws) {
   T.water.offset.set(f * 0.0015, f * 0.001);
   // lanterns
   const ln = ws.lanterns || 0;
-  W_.lanterns.forEach(([m, g], i) => { const v = i < ln; m.visible = g.visible = v; if (v) { const tw = 0.8 + 0.2 * Math.sin(f * 0.3 + i); g.material.opacity = tw; } });
+  W_.lanterns.forEach(([m, g], i) => { const k = clamp((ln - i) / 6); const v = k > 0.001; m.visible = g.visible = v; if (v) { const tw = (0.8 + 0.2 * Math.sin(f * 0.3 + i)) * k; g.material.opacity = tw; m.scale.setScalar(1.1 * k); g.scale.set(6 * k, 6 * k, 1); } });
+  if (ws.hand) { const h = ws.hand; W_.hand.visible = true; W_.hand.position.set((h.u / 256 - 0.5) * 0.42, (0.5 - h.v / 340) * 0.56, 0.004 + h.lift * 0.05); const sc = 1 + h.lift * 0.12; W_.hand.scale.set(sc, sc, 1); } else W_.hand.visible = false;
   applyFx(ws.fx || []);
 }
 

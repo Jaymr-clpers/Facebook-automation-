@@ -43,20 +43,20 @@ export const SHOTS = [
     cam: [{ f: 0, p: [0.15, 1.95, -0.4], t: [0, 1.95, -4.6], fov: 38 }, { f: 42, p: [0.05, 1.95, -0.9], t: [0, 1.95, -4.6], fov: 38 }, { f: 92, p: [0.4, 1.95, 1.2], t: [0, 1.45, -4.6], fov: 44, roll: 3, ease: 'out' }, { f: 104, p: [0.42, 1.95, 1.0], t: [0, 1.45, -4.6], fov: 44, roll: 3.4 }],
     kicks: [{ f: 68, a: 0.05 }], dof: { cInf: 10, target: [0, 1.7, -4.6] } },
   { f0: 105, f1: 300, name: 'tondo', focus: [TONDO, 0, -3], light: [[105, 'tondoDay'], [245, 'tondoDay'], [275, 'golden']],
-    cam: [{ f: 105, p: [TONDO - 1, 7, 16], t: [TONDO - 2, 2.2, -5], fov: 44 }, { f: 148, p: [TONDO - 4.5, 2.6, 8.5], t: [TONDO - 5.6, 1.6, 2.6], fov: 42 },
+    cam: [{ f: 105, p: [TONDO - 1, 8.5, 9.5], t: [TONDO - 2, 1.5, -5], fov: 44 }, { f: 148, p: [TONDO - 4.5, 2.6, 8.5], t: [TONDO - 5.6, 1.6, 2.6], fov: 42 },
       { f: 186, p: [TONDO - 5.4, 1.9, 6.4], t: [TONDO - 6, 1.7, 2.6], fov: 40 }, { f: 212, p: [TONDO + 0.1, 1.45, 4.2], t: [TONDO + 0.05, 1.0, -3], fov: 42 },
       { f: 250, p: [TONDO + 0.05, 1.42, 3.8], t: [TONDO + 0.05, 1.0, -3], fov: 42 }, { f: 296, p: [TONDO - 0.1, 1.55, 0.6], t: [TONDO - 0.6, 1.9, -5.4], fov: 40 }],
     dof: { cInf: 0 } },
   { f0: 301, f1: 450, name: 'stall', focus: [TONDO + 7, 0, -1], light: [[301, 'tondoDay']],
-    cam: [{ f: 301, p: [TONDO + 6.6, 1.55, 2.3], t: [TONDO + 6.3, 1.35, -0.6], fov: 38 }, { f: 340, p: [TONDO + 6.7, 1.6, 2.6], t: [TONDO + 6.4, 1.35, -0.6], fov: 38 },
-      { f: 370, p: [TONDO + 7.4, 1.75, 4.9], t: [TONDO + 7.1, 1.25, -0.6], fov: 42 }, { f: 395, p: [TONDO + 7.4, 1.75, 4.8], t: [TONDO + 7.1, 1.25, -0.6], fov: 42 },
-      { f: 430, p: [TONDO + 6.1, 1.3, 3.4], t: [TONDO + 5.9, 0.95, 0.1], fov: 40 }, { f: 450, p: [TONDO + 6.05, 1.3, 3.2], t: [TONDO + 5.9, 0.95, 0.1], fov: 40 }],
+    cam: [{ f: 301, p: [TONDO + 6.75, 1.55, 2.4], t: [TONDO + 6.45, 1.35, -0.6], fov: 38 }, { f: 340, p: [TONDO + 6.75, 1.6, 2.7], t: [TONDO + 6.45, 1.35, -0.6], fov: 38 },
+      { f: 370, p: [TONDO + 7.05, 1.75, 5.2], t: [TONDO + 7.05, 1.25, -0.6], fov: 42 }, { f: 395, p: [TONDO + 7.05, 1.75, 5.0], t: [TONDO + 7.05, 1.25, -0.6], fov: 42 },
+      { f: 430, p: [TONDO + 5.75, 1.3, 3.4], t: [TONDO + 5.6, 0.95, 0.1], fov: 40 }, { f: 450, p: [TONDO + 5.7, 1.3, 3.2], t: [TONDO + 5.6, 0.95, 0.1], fov: 40 }],
     dof: { cInf: 9 } },
   { f0: 451, f1: 665, name: 'reading', focus: [ROOM, 0, -1.5], light: [[451, 'candle']],
-    cam: [{ f: 451, p: [ROOM - 0.9, 1.55, 1.6], t: [ROOM - 1.4, 1.25, -1.8], fov: 40 }, { f: 552, p: [ROOM - 1.0, 1.5, 0.9], t: [ROOM - 1.5, 1.2, -1.8], fov: 40 },
+    cam: [{ f: 451, p: [ROOM - 0.85, 1.55, 1.8], t: [ROOM - 1.1, 1.25, -1.8], fov: 40 }, { f: 552, p: [ROOM - 0.95, 1.5, 1.1], t: [ROOM - 1.15, 1.2, -1.8], fov: 40 },
       { f: 566, p: [ROOM - 0.55, 2.1, -1.5], t: [ROOM - 0.55, 0.87, -2.05], fov: 34, ease: 'out' }, { f: 608, p: [ROOM - 0.5, 2.02, -1.52], t: [ROOM - 0.52, 0.87, -2.05], fov: 34 },
       { f: 622, p: [ROOM - 0.1, 2.05, -1.5], t: [ROOM - 0.1, 0.87, -2.0], fov: 34 }, { f: 645, p: [ROOM - 0.1, 1.98, -1.52], t: [ROOM - 0.1, 0.87, -2.0], fov: 34 },
-      { f: 665, p: [ROOM - 0.6, 1.75, 0.2], t: [ROOM - 1.7, 1.55, -1.7], fov: 38 }],
+      { f: 665, p: [ROOM - 0.95, 1.7, 0.6], t: [ROOM - 1.2, 1.55, -1.5], fov: 38 }],
     dof: { cInf: 10 } },
   { f0: 666, f1: 785, name: 'clerk', focus: [ROOM, 0, -2], light: [[666, 'roomDay'], [716, 'roomDay'], [730, 'roomNight']],
     cam: [{ f: 666, p: [ROOM - 0.1, 1.75, 1.6], t: [ROOM - 0.1, 1.45, -2.6], fov: 40 }, { f: 716, p: [ROOM + 0.0, 1.72, 1.2], t: [ROOM - 0.1, 1.45, -2.6], fov: 40 },
@@ -64,8 +64,8 @@ export const SHOTS = [
     dof: { cInf: 6 } },
   { f0: 786, f1: 945, name: 'pier', focus: [PIER, 0, -4], light: [[786, 'dusk']],
     cam: [{ f: 786, p: [PIER - 1.6, 1.8, 11.2], t: [PIER + 0.4, 1.2, -5], fov: 42 }, { f: 850, p: [PIER - 1.5, 1.85, 10.9], t: [PIER + 0.5, 1.2, -5], fov: 42 },
-      { f: 900, p: [PIER - 1.4, 2.3, 10.9], t: [PIER + 2.5, 1.8, -10], fov: 42 }, { f: 945, p: [PIER - 2.6, 1.75, 10.9], t: [PIER - 1.9, 1.65, 8.6], fov: 38 }],
-    dof: { cInf: 0, target: [PIER - 1.85, 1.7, 8.6] } },
+      { f: 900, p: [PIER - 1.4, 2.3, 10.9], t: [PIER + 2.5, 1.8, -10], fov: 42 }, { f: 945, p: [PIER - 2.15, 1.75, 10.9], t: [PIER - 1.65, 1.65, 8.6], fov: 38 }],
+    dof: { cInf: 0, target: [PIER - 1.65, 1.7, 8.6] } },
   { f0: 946, f1: 1110, name: 'oath', focus: [ROOM, 0, -2], light: [[946, 'candle']],
     cam: [{ f: 946, p: [ROOM + 0.1, 1.85, 2.4], t: [ROOM - 0.1, 1.45, -2.2], fov: 42 }, { f: 1030, p: [ROOM + 0.05, 1.75, 1.3], t: [ROOM - 0.1, 1.45, -2.2], fov: 42 },
       { f: 1046, p: [ROOM + 0.17, 1.72, -1.45], t: [ROOM + 0.15, 0.85, -2.05], fov: 36, ease: 'out' }, { f: 1110, p: [ROOM + 0.16, 1.62, -1.55], t: [ROOM + 0.15, 0.85, -2.05], fov: 36 }],
@@ -81,11 +81,11 @@ export const SHOTS = [
   { f0: 1306, f1: 1532, name: 'vote', focus: [0, 0, -3], light: [[1306, 'hallDay'], [1470, 'hallDay'], [1500, 'cold']],
     cam: [{ f: 1306, p: [0.6, 2.3, 4.6], t: [0, 1.5, -3.6], fov: 44 }, { f: 1340, p: [0.5, 2.2, 3.6], t: [0.4, 1.6, -3.6], fov: 44 },
       { f: 1356, p: [2.6, 2.4, -2.9], t: [3.6, 2.45, -6], fov: 34, ease: 'out' }, { f: 1388, p: [2.65, 2.4, -3.0], t: [3.6, 2.45, -6], fov: 34 },
-      { f: 1404, p: [-3.6, 1.8, 1.5], t: [0.2, 1.65, -4.2], fov: 40, ease: 'out' }, { f: 1480, p: [-3.4, 1.8, 1.2], t: [0.2, 1.65, -4.2], fov: 40 },
-      { f: 1532, p: [-3.1, 1.78, 0.6], t: [-1.6, 1.7, -1.4], fov: 38 }],
+      { f: 1404, p: [0.75, 1.75, -1.3], t: [1.25, 1.65, -4.5], fov: 36, ease: 'out' }, { f: 1482, p: [0.85, 1.74, -1.7], t: [1.3, 1.65, -4.5], fov: 36 },
+      { f: 1497, p: [-3.3, 1.8, 1.1], t: [-0.6, 1.68, -3.0], fov: 40, ease: 'out' }, { f: 1532, p: [-3.1, 1.78, 0.6], t: [-1.6, 1.7, -1.4], fov: 38 }],
     kicks: [{ f: 1499, a: 0.04 }], dof: { cInf: 9, rack: [[1404, 'off'], [1484, 'off'], [1500, 'and']] } },
   { f0: 1533, f1: 1575, name: 'stormout', focus: [-3, 0, -1], light: [[1533, 'cold']],
-    cam: [{ f: 1533, p: [-3.0, 1.8, 0.8], t: [-2.2, 1.65, -1.3], fov: 40 }, { f: 1575, p: [-2.2, 1.9, 2.4], t: [-6.2, 1.4, -0.6], fov: 42 }],
+    cam: [{ f: 1533, p: [-3.0, 1.8, 0.8], t: [-2.2, 1.65, -1.3], fov: 40 }, { f: 1560, p: [-2.5, 1.8, 2.6], t: [-6.9, 1.3, -0.5], fov: 44 }, { f: 1575, p: [-2.7, 1.8, 2.4], t: [-6.9, 1.3, -0.5], fov: 44 }],
     kicks: [{ f: 1571, a: 0.06 }], dof: { cInf: 0 } },
   { f0: 1576, f1: 1700, name: 'arrest', focus: [0, 0, -2.5], light: [[1576, 'cold']],
     cam: [{ f: 1576, p: [0.5, 2.0, 3.8], t: [0, 1.5, -3], fov: 42 }, { f: 1700, p: [0.25, 1.8, 0.9], t: [0, 1.6, -3.4], fov: 42 }],
@@ -121,7 +121,7 @@ export function dofAt(f, cam) {
     // rack between official (1.4,-4.5) and Andrés (-2.2,-1.2)
     const off = [1.4, 1.7, -4.5], and = [-2.2, 1.7, -1.2];
     if (f < 1404) { cInf = f > 1350 && f < 1395 ? 0 : 6; target = cam.t; }
-    else { const t = ss(prog(f, 1486, 1500)); const dOff = dist(cam.p, off), dAnd = dist(cam.p, and); return { focus: lerp(dOff, dAnd, t), cInf: 10 }; }
+    else if (f < 1484) { return { focus: dist(cam.p, off), cInf: 6 }; } else { const t = ss(prog(f, 1486, 1500)); const dOff = dist(cam.p, off), dAnd = dist(cam.p, and); return { focus: lerp(dOff, dAnd, t), cInf: 10 }; }
   }
   return { focus: Math.max(0.3, dist(cam.p, target)), cInf };
 }
@@ -165,13 +165,13 @@ export function actorsAt(f) {
     case 'hook': {
       const up = action(f, 12, 12);
       const drop = ss(prog(f, 64, 74));
-      const arms = blendPose(poseT('hang', 'fist', up), POSES.grabbedB, drop);
+      const arms = blendPose(poseT('hang', 'fist', up), POSES.hangTight, drop);
       const expr = f < 14 ? 'determined' : f < 62 ? 'shout' : f < 66 ? 'determined' : 'shock';
       push(A(f, 'andres', 'andresKKK', 0, -4.6, { arms, expr: f >= 30 && f < 62 ? 'proud' : expr, dy: bobs(f, [17, 56]) }));
       for (const [id, cast, side] of [['sold1', 'soldier1', -1], ['sold2', 'soldier2', 1]]) {
         const w = walk(f, 48, 22, 4); if (f < 46) continue;
         const x = lerp(side * 3.2, side * 0.95, w.t);
-        push(A(f, id, cast, x, -4.4, { pose: f > 66 ? 'reach' : 'rifle', prop: f > 66 ? null : 'rifle', expr: 'angry', walk: w.on, wph: w.ph, flip: side > 0 }));
+        push(A(f, id, cast, x, -4.4, { arms: f > 64 ? poseT('rifle', 'grab', action(f, 64, 8)) : POSES.rifle, prop: f > 64 ? null : 'rifle', expr: 'angry', walk: w.on, wph: w.ph, flip: side > 0 }));
       }
       break;
     }
@@ -192,28 +192,31 @@ export function actorsAt(f) {
       const X = TONDO + 7;
       const canes = f < 341;
       const offer = f >= 345 ? action(f, 345, 12) : 0;
-      push(A(f, 'andres', 'andresTeen', X - 0.75, -0.6, { s: 0.9, pose: canes ? 'holdR' : null, arms: canes ? null : poseT('hang', 'sell', offer), prop: canes ? 'canes' : 'fan', expr: f > 380 ? 'smile' : 'determined', look: f > 345 && f < 400 ? 0.8 : 0, dy: bobs(f, [321, 343]) }));
+      push(A(f, 'andres', 'andresTeen', X - 0.55, -0.6, { s: 0.9, pose: canes ? 'canes' : null, arms: canes ? null : poseT('hang', 'sell', offer), prop: canes ? 'canes' : 'fan', expr: f > 380 ? 'smile' : 'determined', look: f > 345 && f < 400 ? 0.8 : 0, dy: bobs(f, [321, 343]) }));
       const pay = f >= 367 ? action(f, 367, 12) : 0;
-      push(A(f, 'cust', 'customer', X + 1.15, 0.2, { arms: poseT('hang', 'reachR', pay), prop: f >= 367 && f < 392 ? 'coin' : null, expr: 'smile', look: -0.8, flip: true }));
+      push(A(f, 'cust', 'customer', X + 0.65, 0.2, { arms: poseT('hang', 'reachR', pay), prop: f >= 367 && f < 392 ? 'coin' : null, expr: 'smile', look: -0.8, flip: true }));
       const fed = f >= 400;
-      push(A(f, 'sib1', 'sib1', X - 1.75, 0.35, { s: 0.74, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'smile' : 'worried', pop: fed ? undefined : undefined }));
-      push(A(f, 'sib2', 'sib2', X - 2.3, 0.15, { s: 0.68, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'laugh' : 'neutral' }));
-      push(A(f, 'sib5', 'sib5', X - 1.25, 0.75, { s: 0.5, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'smile' : 'neutral' }));
+      push(A(f, 'sib1', 'sib1', X - 1.45, 0.35, { s: 0.74, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'smile' : 'worried', pop: fed ? undefined : undefined }));
+      push(A(f, 'sib2', 'sib2', X - 1.95, 0.15, { s: 0.68, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'laugh' : 'neutral' }));
+      push(A(f, 'sib5', 'sib5', X - 1.0, 0.75, { s: 0.5, pose: fed ? 'holdR' : 'hang', prop: fed ? 'bowl' : null, expr: fed ? 'smile' : 'neutral' }));
       break;
     }
     case 'reading': {
       const X = ROOM;
-      const slate = f < 482;
-      const readUp = f >= 503 ? action(f, 503, 12) : 0;
-      push(A(f, 'andres', 'andresTeen', X - 1.75, -1.55, { s: 0.92, arms: slate ? POSES.holdR : poseT('hang', 'read', readUp), prop: slate ? 'slate' : (f >= 503 ? 'book' : null),
+      const slate = f < 497;
+      const readUp = f >= 499 ? action(f, 499, 12) : 0;
+      const lower = ss(prog(f, 478, 492));
+      push(A(f, 'andres', 'andresTeen', X - 1.2, -1.45, { s: 0.92, arms: slate ? blendPose(POSES.holdR, POSES.hang, lower) : poseT('hang', 'read', readUp), prop: slate ? 'slate' : (f >= 499 ? 'book' : null),
         expr: f < 497 ? 'sad' : f < 640 ? 'determined' : 'shock', lookY: f >= 503 && f < 640 ? 0.6 : 0, dy: bobs(f, [474, 532, 637]) }));
       break;
     }
     case 'clerk': {
       const X = ROOM;
-      const st1 = f >= 686 && f < 692, st2 = f >= 699 && f < 705;
-      const night = f >= 724;
-      push(A(f, 'andres', 'andresClerk', X - 0.15, -2.78, { pose: night ? 'hang' : (st1 || st2 ? 'stampDown' : 'stamp'), prop: night ? null : 'stamp', expr: night ? 'smile' : 'neutral', look: night ? 1 : 0, lookY: night ? -0.6 : 0, tilt: night ? 6 : 0, dy: (st1 || st2) ? -0.01 : 0 }));
+      const night = f >= 722;
+      const ph = ((f - 674) % 10 + 10) % 10; const stamping = f >= 674 && f < 714;
+      const down = stamping ? (ph < 5 ? ss(ph / 5) : 1 - ss((ph - 5) / 5)) : 0;
+      const st1 = stamping && ph >= 4 && ph <= 6, st2 = false;
+      push(A(f, 'andres', 'andresClerk', X - 0.15, -2.78, { arms: night ? POSES.hang : poseT('stamp', 'stampDown', down), prop: night ? null : 'stamp', expr: night ? 'smile' : 'neutral', look: night ? 1 : 0, lookY: night ? -0.6 : 0, tilt: night ? 6 : 0, dy: (st1 || st2) ? -0.01 : 0 }));
       break;
     }
     case 'pier': {
@@ -221,20 +224,23 @@ export function actorsAt(f) {
       // Rizal + guard walk the pier, board, vanish
       const w = walk(f, 790, 82, 10);
       const b = prog(f, 872, 896);
-      if (f < 897) {
-        const z = lerp(1.2, -8.6, w.t), x = lerp(X, X + 2.4, ss(b));
-        push(A(f, 'rizal', 'rizal', x, z, { y: 0.1 + b * 0.5, walk: f < 896 ? 1 : 0, wph: f * 0.25, expr: 'worried', pose: 'hang' }));
-        push(A(f, 'guard', 'guard', x + 0.6, z + 0.35 - b * 0.3, { y: 0.1 + clamp(b - 0.2) * 0.5, walk: f < 896 ? 1 : 0, wph: f * 0.25 + 1.5, expr: 'angry', pose: 'rifle', prop: 'rifle' }));
+      {
+        const sp = sst(prog(f, 898, 1000)) * 0.6; const sx = 904.2 + sp * 30, sz = -11 - sp * 70;
+        const bx = lerp(X, sx - 1.3, ss(b)), bz = lerp(-8.6, sz + 2.2, ss(b)), by = lerp(0.1, 1.38, ss(b));
+        const z = f < 872 ? lerp(1.2, -8.6, w.t) : bz, x = f < 872 ? X : bx;
+        const moving = f < 896 ? 1 : 0;
+        push(A(f, 'rizal', 'rizal', x, z, { y: f < 872 ? 0.1 : by, walk: moving, wph: f * 0.25, expr: 'worried', pose: f > 905 ? 'wave' : 'hang', look: f > 905 ? -0.6 : 0, noBlob: f >= 872 }));
+        push(A(f, 'guard', 'guard', x + 0.6, z + 0.35, { y: f < 872 ? 0.1 : by, walk: moving, wph: f * 0.25 + 1.5, expr: 'angry', pose: 'rifle', prop: 'rifle', noBlob: f >= 872 }));
       }
       const mad = f >= 912;
-      push(A(f, 'andres', 'andres', X - 1.85, 8.6, { y: 0, pose: mad ? 'fist' : 'hang', arms: mad ? poseT('hang', 'hip', action(f, 912, 10)) : null, expr: f < 848 ? 'worried' : mad ? 'angry' : 'sad', look: 0.3, lookY: 0.2, flip: false }));
+      push(A(f, 'andres', 'andres', X - 1.58, 8.6, { y: 0, pose: mad ? 'fist' : 'hang', arms: mad ? poseT('hang', 'hip', action(f, 912, 10)) : null, expr: f < 848 ? 'worried' : mad ? 'angry' : 'sad', look: 0.3, lookY: 0.2, flip: false }));
       break;
     }
     case 'oath': {
       const X = ROOM;
       const cheer = f >= 1004;
       const raise = f >= 998 ? action(f, 998, 12) : 0;
-      push(A(f, 'andres', 'andres', X - 0.95, -1.1, { arms: poseT('hang', 'fist', raise), expr: f < 996 ? 'determined' : 'shout', dy: bobs(f, [1006]) }));
+      push(A(f, 'andres', 'andres', X - 0.35, -0.85, { arms: poseT('hang', 'fist', raise), expr: f < 996 ? 'determined' : 'shout', dy: bobs(f, [1006]) }));
       const mem = [['m1', 'kkk1', X - 1.85, -1.75], ['m2', 'kkk2', X + 0.95, -1.35], ['m3', 'kkk3', X + 1.75, -1.95], ['m4', 'kkk4', X - 0.65, -2.85], ['m5', 'kkk2', X + 0.55, -2.85]];
       mem.forEach(([id, c, x, z], i) => push(A(f, id, c, x, z, { pose: cheer && f > 1010 + i * 3 ? 'up' : 'hang', expr: cheer ? 'laugh' : 'determined', dy: cheer ? laughB(f, i) : 0, tilt: cheer ? laughT(f, i) : 0 })));
       break;
@@ -267,18 +273,18 @@ export function actorsAt(f) {
       break;
     }
     case 'stormout': {
-      const w = walk(f, 1540, 26, 6);
-      if (f < 1567) push(A(f, 'andres', 'andresKKK', lerp(-2.2, -6.3, w.t), lerp(-1.2, -0.5, w.t), { expr: 'angry', pose: 'hangTight', walk: w.on, wph: w.ph, dy: bobs(f, [1542, 1551]) }));
+      const w = walk(f, 1538, 30, 7);
+      if (f < 1569) push(A(f, 'andres', 'andresKKK', lerp(-2.2, -7.9, w.t), lerp(-1.2, -0.5, w.t), { expr: 'angry', pose: 'hangTight', walk: w.on, wph: w.ph, dy: bobs(f, [1542, 1551]) }));
       push(A(f, 'off1', 'official1', 1.4, -4.5, { pose: 'laugh', expr: 'laugh', tilt: laughT(f), dy: laughB(f) }));
       push(A(f, 'off2', 'official2', -1.4, -4.5, { pose: 'belly', expr: 'smile' }));
       break;
     }
     case 'arrest': {
       const grab = f >= 1621 ? action(f, 1621, 10) : 0;
-      push(A(f, 'andres', 'andresKKK', 0, -1.6, { arms: poseT('hang', 'grabbedB', grab), expr: f < 1615 ? 'worried' : 'shock', dy: bobs(f, [1621]) }));
+      push(A(f, 'andres', 'andresKKK', 0, -1.6, { arms: poseT('hang', 'hangTight', grab), expr: f < 1615 ? 'worried' : 'shock', sy: 1 - 0.03 * grab, dy: bobs(f, [1621]) }));
       for (const [id, cast, side] of [['sold1', 'soldier1', -1], ['sold2', 'soldier2', 1]]) {
         const w = walk(f, 1596, 26, 5);
-        push(A(f, id, cast, lerp(side * 3.4, side * 0.95, w.t), lerp(-0.8, -1.45, w.t), { pose: f >= 1621 ? 'reach' : 'rifle', prop: f >= 1621 ? null : 'rifle', expr: 'angry', walk: w.on, wph: w.ph, flip: side > 0 }));
+        push(A(f, id, cast, lerp(side * 3.4, side * 0.95, w.t), lerp(-0.8, -1.45, w.t), { arms: f >= 1618 ? poseT('rifle', 'grab', action(f, 1618, 8)) : POSES.rifle, prop: f >= 1618 ? null : 'rifle', expr: 'angry', walk: w.on, wph: w.ph, flip: side > 0 }));
       }
       const judgeUp = f >= 1663;
       push(A(f, 'j1', 'judge1', 1.4, -4.5, { expr: 'angry', pose: judgeUp ? 'point' : 'hang', flip: true }));
@@ -287,10 +293,10 @@ export function actorsAt(f) {
       break;
     }
     case 'sentence': {
-      push(A(f, 'andres', 'andresKKK', 0, -1.6, { pose: 'grabbedB', expr: f < 1758 ? 'shock' : 'sad', tilt: f > 1760 ? -6 * ss(prog(f, 1760, 1775)) : 0, blink: (f > 1768 && f < 1776) || undefined }));
-      for (const [id, cast, side] of [['sold1', 'soldier1', -1], ['sold2', 'soldier2', 1]]) push(A(f, id, cast, side * 0.95, -1.45, { pose: 'reach', expr: 'angry', flip: side > 0 }));
+      push(A(f, 'andres', 'andresKKK', 0, -1.6, { pose: 'hangTight', sy: 0.97, expr: f < 1758 ? 'shock' : 'sad', tilt: f > 1760 ? -6 * ss(prog(f, 1760, 1775)) : 0, blink: (f > 1768 && f < 1776) || undefined }));
+      for (const [id, cast, side] of [['sold1', 'soldier1', -1], ['sold2', 'soldier2', 1]]) push(A(f, id, cast, side * 0.95, -1.45, { pose: 'grab', expr: 'angry', flip: side > 0 }));
       const sp = f >= 1744 ? (f < 1758 ? -ss(prog(f, 1744, 1756)) * 0.2 : 1) : 0;
-      push(A(f, 'j1', 'judge1', 1.4, -4.5, { pose: f >= 1756 ? 'stampDown' : 'stamp', prop: 'stamp', expr: 'angry', flip: true }));
+      push(A(f, 'j1', 'judge1', 1.4, -4.5, { arms: f < 1740 ? POSES.stampDown : f < 1756 ? poseT('stampDown', 'stamp', action(f, 1740, 10)) : poseT('stamp', 'stampDown', ss(prog(f, 1756, 1759))), prop: 'stamp', expr: 'angry', flip: true }));
       push(A(f, 'j2', 'judge2', 0.1, -4.55, { expr: 'angry' }));
       break;
     }
@@ -321,6 +327,7 @@ export function worldAt(f) {
   ws.tally = n === 'vote' || n === 'stormout';
   if (ws.tally) { const t = prog(f, 1324, 1380); ws.tallyA = Math.round(lerp(0, 8, Math.min(1, t * 1.6))); ws.tallyB = Math.round(lerp(0, 19, t)); }
   ws.door = n === 'stormout' ? (f < 1552 ? 0 : f < 1567 ? -1.4 * easeOut(prog(f, 1552, 1560)) : -1.4 * (1 - easeOut(prog(f, 1567, 1571)))) : 0;
+  ws.hand = n === 'oath' ? handAt(f) : null;
   ws.hallFlagTint = n === 'hook' ? mixC('#ffffff', '#8a90b0', ss(prog(f, 46, 70))) : (n === 'arrest' || n === 'sentence') ? '#9aa0c0' : '#ffffff';
   ws.night = n === 'reading' || n === 'oath' || (n === 'clerk' && f >= 724);
   ws.roomFlag = n === 'oath';
@@ -331,7 +338,7 @@ export function worldAt(f) {
   ws.dream = n === 'clerk' ? clamp(action(f, 744, 12), 0, 1.15) : 0;
   const L = lightFor(f); ws.candle = L.candle || 0;
   ws.ship = n === 'pier' ? sst(prog(f, 898, 1000)) * 0.6 : 0;
-  ws.lanterns = n === 'lanterns' ? Math.round(lerp(3, 250, ss(prog(f, 1118, 1166)))) : 0;
+  ws.lanterns = n === 'lanterns' ? lerp(3, 250, ss(prog(f, 1118, 1166))) : 0;
   if (n === 'today') { ws.fill2 = 30; ws.fill2Pos = [MOD, 3, -2]; ws.fill2Col = '#ffcf8a'; }
   if (n === 'hook' || n === 'vote' || n === 'arrest' || n === 'sentence' || n === 'stormout') { ws.fill2 = 0; }
   // ---- fx ----
@@ -353,4 +360,21 @@ export function worldAt(f) {
     }
   }
   return ws;
+}
+
+// thumb-press hand over the oath paper (canvas coords of the paper, 256x340)
+const PRINTS = [[60, 230], [128, 240], [196, 228], [80, 292], [160, 296], [210, 286]];
+const PT_T = [1054, 1063, 1073, 1082, 1089, 1096];
+function handAt(f) {
+  if (f < 1042 || f > 1108) return null;
+  let pos, lift = 1;
+  const start = [128, 470], end = [150, 480];
+  if (f < PT_T[0] - 2) { const t = sst(prog(f, 1042, PT_T[0] - 2)); pos = [lerp(start[0], PRINTS[0][0], t), lerp(start[1], PRINTS[0][1], t)]; }
+  else if (f > PT_T[5] + 2) { const t = sst(prog(f, PT_T[5] + 2, 1106)); pos = [lerp(PRINTS[5][0], end[0], t), lerp(PRINTS[5][1], end[1], t)]; }
+  else {
+    let i = 0; for (let k = 0; k < 6; k++) if (f >= PT_T[k] - 2) i = k;
+    if (f <= PT_T[i] + 2) { pos = PRINTS[i]; lift = Math.abs(f - PT_T[i]) / 2; }
+    else { const t = sst(prog(f, PT_T[i] + 2, PT_T[i + 1] - 2)); pos = [lerp(PRINTS[i][0], PRINTS[i + 1][0], t), lerp(PRINTS[i][1], PRINTS[i + 1][1], t)]; }
+  }
+  return { u: pos[0], v: pos[1], lift: clamp(lift) };
 }

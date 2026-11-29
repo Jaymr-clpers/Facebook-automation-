@@ -25,14 +25,16 @@ export const POSES = {
   reachR: [[8, 6], [72, 4]],
   cheek: [[26, -150], [26, -150]],  // hands on cheeks
   tear: [[38, -78], [38, -78]],     // tearing paper in front
-  tearOpen: [[70, -40], [70, -40]], // ripped apart
+  tearOpen: [[52, -62], [52, -62]], // ripped apart
   shrug: [[50, -60], [50, -60]],
   sell: [[8, 6], [55, 60]],         // offering fan up/right
   rifle: [[30, -100], [20, -60]],
   grabbedL: [[60, 10], [8, 6]],
   grabbedB: [[55, 10], [55, 10]],
-  stamp: [[8, 6], [40, -60]],
-  stampDown: [[8, 6], [30, -30]],
+  stamp: [[8, 6], [95, 45]],
+  stampDown: [[8, 6], [35, -30]],
+  grab: [[8, 6], [62, -12]],
+  canes: [[8, 6], [28, -25]],
   read: [[30, -120], [30, -120]],
   flagUp: [[8, 6], [150, 10]],
   flagHold: [[8, 6], [40, -80]],
