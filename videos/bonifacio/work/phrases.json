@@ -1,0 +1,191 @@
+[
+{
+"text": "You start a revolution.",
+"t0": 0.0,
+"t1": 0.96,
+"f0": 0,
+"f1": 29
+},
+{
+"text": "Then the revolution kills you.",
+"t0": 1.54,
+"t1": 3.0,
+"f0": 46,
+"f1": 90
+},
+{
+"text": "Tondo, Manila.",
+"t0": 3.7,
+"t1": 4.3,
+"f0": 111,
+"f1": 129
+},
+{
+"text": "1863.",
+"t0": 4.96,
+"t1": 5.4,
+"f0": 149,
+"f1": 162
+},
+{
+"text": "You're the oldest of six kids.",
+"t0": 6.52,
+"t1": 7.68,
+"f0": 196,
+"f1": 230
+},
+{
+"text": "By your teens, your parents are gone.",
+"t0": 8.36,
+"t1": 9.76,
+"f0": 251,
+"f1": 293
+},
+{
+"text": "So you make canes and paper fans and sell them on the street to keep your brothers and sisters fed.",
+"t0": 10.3,
+"t1": 14.5,
+"f0": 309,
+"f1": 435
+},
+{
+"text": "You never finish school.",
+"t0": 15.2,
+"t1": 16.12,
+"f0": 456,
+"f1": 484
+},
+{
+"text": "But you read everything you can borrow.",
+"t0": 16.58,
+"t1": 18.04,
+"f0": 497,
+"f1": 541
+},
+{
+"text": "Books about the French Revolution.",
+"t0": 18.62,
+"t1": 19.68,
+"f0": 559,
+"f1": 590
+},
+{
+"text": "Novels about the poor rising up.",
+"t0": 20.48,
+"t1": 21.86,
+"f0": 614,
+"f1": 656
+},
+{
+"text": "You work as a clerk by day.",
+"t0": 22.42,
+"t1": 23.66,
+"f0": 673,
+"f1": 710
+},
+{
+"text": "At night, you dream of a free country.",
+"t0": 24.1,
+"t1": 25.92,
+"f0": 723,
+"f1": 778
+},
+{
+"text": "Then, in 1892, Spain arrests a writer named Jos\u00e9 Rizal and sends him away.",
+"t0": 26.32,
+"t1": 30.96,
+"f0": 790,
+"f1": 929
+},
+{
+"text": "That very night, you secretly found the Katipunan.",
+"t0": 31.68,
+"t1": 34.1,
+"f0": 950,
+"f1": 1023
+},
+{
+"text": "New members sign their oath in their own blood.",
+"t0": 34.66,
+"t1": 36.58,
+"f0": 1040,
+"f1": 1097
+},
+{
+"text": "It grows into tens of thousands.",
+"t0": 37.16,
+"t1": 38.8,
+"f0": 1115,
+"f1": 1164
+},
+{
+"text": "In 1896, you tear up your tax papers and the revolution begins.",
+"t0": 39.34,
+"t1": 43.02,
+"f0": 1180,
+"f1": 1291
+},
+{
+"text": "But at a vote in Cavite, you lose the top job.",
+"t0": 43.72,
+"t1": 46.18,
+"f0": 1312,
+"f1": 1385
+},
+{
+"text": "Then someone says you're not even fit for the smaller one.",
+"t0": 46.564,
+"t1": 48.984,
+"f0": 1397,
+"f1": 1470
+},
+{
+"text": "You're not a lawyer, they say.",
+"t0": 49.584,
+"t1": 50.644,
+"f0": 1488,
+"f1": 1519
+},
+{
+"text": "You storm out.",
+"t0": 51.304,
+"t1": 52.024,
+"f0": 1539,
+"f1": 1561
+},
+{
+"text": "Weeks later, your own side arrests you and puts you on trial for treason.",
+"t0": 52.684,
+"t1": 56.264,
+"f0": 1581,
+"f1": 1688
+},
+{
+"text": "Your own revolution sentences you to death.",
+"t0": 56.944,
+"t1": 58.864,
+"f0": 1708,
+"f1": 1766
+},
+{
+"text": "You're 33.",
+"t0": 59.384,
+"t1": 59.884,
+"f0": 1782,
+"f1": 1797
+},
+{
+"text": "And today, your country doesn't mark the day you died.",
+"t0": 60.744,
+"t1": 63.244,
+"f0": 1822,
+"f1": 1897
+},
+{
+"text": "It celebrates the day you were born.",
+"t0": 63.804,
+"t1": 65.324,
+"f0": 1914,
+"f1": 1960
+}
+]
