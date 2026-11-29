@@ -1,3 +1,4 @@
 vo.raw
 frames/
 *.wav
+__pycache__/
