@@ -1015,8 +1015,8 @@ def hourglass(c, cx, cy, s, b, t, sand=0.5):
 GX0, GY0, CW, CH = 150, 560, 15.0, 8.75
 
 
-def week_grid(c, t, used_rows, b=1.0, lit_after=None):
-    for r in range(80):
+def week_grid(c, t, used_rows, b=1.0, lit_after=None, max_rows=80):
+    for r in range(max_rows):
         y = GY0 + r * CH
         for k in range(52):
             x = GX0 + k * CW
@@ -1218,8 +1218,9 @@ def sc2(c, t):  # 2.03 - 7.16  not today, but it's coming; doesn't care about yo
 
 def sc3(c, t):  # 7.16 - 16.26  4,000 weeks; a thousand already gone; what about the rest?
     used = int(round(20 * eo(prog(t, 11.71, 1.3))))
-    week_grid(c, t, used, prog(t, 7.16, 0.4) * 0.4 + 0.6)
-    pill(c, 540, 1320, "≈ 4,000 WEEKS", 32, 1.0, pop(t, 8.88))
+    mr = int(round(lerp(80, 40, eo(prog(t, 14.0, 0.6)))))
+    week_grid(c, t, used, prog(t, 7.16, 0.4) * 0.4 + 0.6, max_rows=mr)
+    pill(c, 540, 1320, "≈ 4,000 WEEKS", 32, 1.0 - prog(t, 13.9, 0.3), pop(t, 8.88))
     if used > 0:
         pill(c, 540, GY0 + 10 * CH, "GONE", 30, 1.0, pop(t, 13.04))
     if t > 14.6:
@@ -1399,7 +1400,7 @@ SCENES = [(0.0, 2.03, sc1), (2.03, 7.16, sc2), (7.16, 16.26, sc3), (16.26, 20.56
 CAM_KEYS = [
     (0.0, 1.25, 540, 1000, 0), (1.0, 1.05, 540, 960, 0.9),
     (2.03, 1.0, 540, 980, 0), (4.4, 1.15, 700, 980, 0.6), (5.2, 1.1, 480, 900, 0.5),
-    (7.16, 1.0, 540, 930, 0), (11.6, 1.15, 540, 700, 0.6), (14.2, 2.2, GX0 + 8, GY0 + 20 * CH + 4, 1.2),
+    (7.16, 1.0, 540, 930, 0), (11.6, 1.0, 540, 930, 0.6), (14.2, 2.2, GX0 + 8, GY0 + 20 * CH + 4, 1.2),
     (16.26, 1.0, 540, 950, 0), (19.4, 1.15, 540, 820, 0.4),
     (20.56, 1.15, 520, 820, 0), (22.8, 1.0, 540, 960, 0.6),
     (26.23, 1.0, 560, 1000, 0), (28.0, 1.15, 720, 940, 0.5),
@@ -1430,7 +1431,7 @@ HIGHLIGHTS = [
 EMPH_T = [st for (_, _, ws) in CAPS for (_, st, sty) in ws if sty in ("b", "i")]
 SCENE_STARTS = [a for (a, _, _) in SCENES]
 FOOTERS = [
-    (7.16, 16.26, "ILLUSTRATIVE (80-YEAR LIFE)"),
+    (7.16, 14.2, "ILLUSTRATIVE (80-YEAR LIFE)"),
     (37.45, 47.6, "GILOVICH & MEDVEC, JPSP 1994 · ILLUSTRATIVE CURVES"),
 ]
 
