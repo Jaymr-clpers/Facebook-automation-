@@ -1,6 +1,6 @@
 """Mix voice + SFX + looped music bed (music_bed.wav) with ducking, then mux onto the video.
 
-Music sits ~20 dB under the voice and dips another 6 dB while the voice is speaking
+Music sits ~16 dB under the voice and dips another 6 dB while the voice is speaking
 (fast attack, ~300 ms release), so the song's own vocals stay out of the way.
 Usage: python mix_music.py VOICE.mp3 VIDEO_IN.mp4 VIDEO_OUT.mp4
 """
@@ -39,7 +39,7 @@ if __name__ == "__main__":
         env[i] = prev + (active[i] - prev) * k
     duck = np.repeat(10 ** (-6 * env / 20), hop)[:n]
     speech = v[np.repeat(active, hop)[:n] > 0.5]
-    gain = 10 ** ((rms_db(speech) - 20 - rms_db(m)) / 20)
+    gain = 10 ** ((rms_db(speech) - 16 - rms_db(m)) / 20)
     m = m * gain * duck
     mix = v + s + m
     mix *= 0.95 / np.abs(mix).max()
