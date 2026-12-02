@@ -26,7 +26,37 @@ Kaya bago ka mag-comment, bago ka tumawa, tanungin mo ang sarili mo: tumutulong 
 Walang taong walang ambag. Minsan, hindi lang nakikita.
 ```
 
-**Rough English meaning (for you, not to record):** Imagine wearing a medal that says "Pinaka walang ambag" (the one who contributed least) in front of the whole country. That happened to Daniela Stranner on PBB Collab Edition 3.0. After a streetwear-selling task, her fellow housemates voted her and Eugene Reggio "pinaka walang ambag", and they had to wear the medal. In the confession room Daniela cried: "I did all that because I wanna help everybody, yet I'm the one who's carrying this." Her biggest worry was her family; she said she came in to prove herself and make her parents proud. Kuya said it was never meant to humiliate her. But even Season 1 Big Winner Nene Tamayo spoke up: "A task is different from public shaming." She has a point: feedback points out what was wrong with what you did; shaming makes you feel something is wrong with you. So before you comment or laugh, ask: am I helping, or just adding weight? Nobody contributes nothing. Sometimes it just isn't seen.
+## English version (to record), 180 words, ~65 s
+
+```
+Imagine wearing a medal that says "Pinaka walang ambag." The one who contributed the least. In front of the whole country.
+
+That's what happened to Daniela Stranner on Pinoy Big Brother Collab Edition 3.0.
+
+After a streetwear selling task, her fellow housemates voted her and Eugene Reggio as the ones who contributed the least. And they had to wear the medal.
+
+In the confession room, Daniela broke down. "I did all of that because I wanna help everybody, yet I'm the one who's carrying this."
+
+Her biggest worry? Her family. She said she came in to prove herself and make her parents proud.
+
+Big Brother said it was never meant to humiliate her. But even the very first Big Winner, Nene Tamayo, spoke up. "A task is different from public shaming."
+
+And she has a point. Feedback tells you what was wrong with what you did. Shaming makes you feel like something is wrong with you.
+
+So before you comment, before you laugh, ask yourself: am I helping, or just adding weight?
+
+Nobody contributes nothing. Sometimes, it's just not seen.
+```
+
+**Translation notes for the English version:**
+- **Kept in Tagalog:** "Pinaka walang ambag" is the medal's actual wording, so it stays, followed by its meaning.
+- **Daniela's quote:** her Taglish line ("Ginawa ko lahat 'yon kasi I wanna help everybody, yet I'm the one who's carrying this") is translated. Only "Ginawa ko lahat 'yon" became "I did all of that"; the English half is her own words.
+- **Nene Tamayo's quote:** "Iba ang task sa public shaming" is translated as "A task is different from public shaming." If you want her own English words instead, LionhearTV quotes her as: "Medals are meant to celebrate achievements, not to be used as a weapon to bully others."
+- **"Kuya":** written as "Big Brother" for international viewers.
+
+---
+
+**Rough English meaning of the Tagalog version (for you, not to record):** Imagine wearing a medal that says "Pinaka walang ambag" (the one who contributed least) in front of the whole country. That happened to Daniela Stranner on PBB Collab Edition 3.0. After a streetwear-selling task, her fellow housemates voted her and Eugene Reggio "pinaka walang ambag", and they had to wear the medal. In the confession room Daniela cried: "I did all that because I wanna help everybody, yet I'm the one who's carrying this." Her biggest worry was her family; she said she came in to prove herself and make her parents proud. Kuya said it was never meant to humiliate her. But even Season 1 Big Winner Nene Tamayo spoke up: "A task is different from public shaming." She has a point: feedback points out what was wrong with what you did; shaming makes you feel something is wrong with you. So before you comment or laugh, ask: am I helping, or just adding weight? Nobody contributes nothing. Sometimes it just isn't seen.
 
 ---
 
