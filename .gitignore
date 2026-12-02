@@ -1,3 +1,5 @@
 __pycache__/
 videos/*/mix_voice_sfx.wav
 videos/*/sfx_stem.wav
+videos/*/music_bed.wav
+videos/*/mix_voice_sfx_music.wav
