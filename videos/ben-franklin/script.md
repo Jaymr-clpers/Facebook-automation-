@@ -61,7 +61,7 @@ Labels: show the source label on the study scene. The bar heights are relative (
 | "Your brain hates contradictions. If I helped you, I must like you." | The standard explanation (cognitive dissonance / self-perception) | Framing, not a direct finding. |
 | Works best on people who are cold to you | Extrapolation from Franklin's case | Presented as advice. |
 
-**Optional extra line if commenters push back:** a 2015 replication (Niiya, *Journal of Social Psychology*) found that a favor request increased liking toward the requester, even when the person was only asked and didn't do the favor.
+**If commenters push back:** there's a 2015 follow-up, Niiya, "Does a favor request increase liking toward the requester?" (*Journal of Social Psychology*). I only confirmed its title, not its results, so read it before citing it.
 
 Sources checked: [Ben Franklin effect (Wikipedia)](https://en.wikipedia.com/wiki/Ben_Franklin_effect), [Scilit record of Jecker & Landy 1969](https://scilit.com/publications/b13f0e9d3b150b49cf3a53c57982ba0e), [The Decision Lab](https://thedecisionlab.com/fr-CA/biases/benjamin-franklin-effect), [Effectiviology](https://effectiviology.com/?p=1985), [ChangingMinds](https://changingminds.org/explanations/theories/ben_franklin_effect.html).
 
