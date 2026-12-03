@@ -1591,7 +1591,8 @@ def sc3(c, t):  # 12.01 - 29.09  Zajonc 1968: words, characters, faces; seen mor
                 flashcard(c, x, 960, kind, a, n)
         lab = [("MADE-UP WORDS", 220, 15.64), ("CHARACTERS", 540, 16.98), ("STRANGERS", 860, 18.3)]
         for (txt, x, st) in lab:
-            c.text(x, 1180, txt, 18, 0.6 * prog(t, st, 0.3), track=4)
+            if t > st:
+                c.text(x, 1180, txt, 18, 0.6 * prog(t, st, 0.3), track=4)
     else:
         x0, x1, yb = 180, 900, 1200
         c.line([(x0, 760), (x0, yb), (x1, yb)], 0.55, 4)
